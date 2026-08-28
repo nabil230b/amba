@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD PAK AMBATUKAM</title>
+    <!-- Google Fonts untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Container untuk Salju Pink -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- YouTube Audio Player (Tersembunyi) -->
+    <div id="player-wrapper">
+        <div id="player"></div>
+    </div>
+
+    <div class="content-wrapper">
+        <!-- Tampilan Awal: Tombol & Kado -->
+        <div id="giftSection" class="active">
+            <div class="gift-box" id="giftBox">
+                <div class="lid"></div>
+                <div class="box"></div>
+                <div class="ribbon"></div>
+            </div>
+            <button id="openBtn">BUKA KADO SPESIAL 🎁</button>
+        </div>
+
+        <!-- Tampilan Pesan: Muncul setelah kado dibuka -->
+        <div id="messageCard" class="card hidden">
+            <div class="icon-birthday">🎂</div>
+            <h1 class="main-title">Selamat Ulang Tahun<br><span>Pak AMBATUKAM</span></h1>
+            <p class="quote">"Semoga hari-harimu penuh dengan kebahagiaan dan kesuksesan yang luar biasa!"</p>
+            <div class="divider"></div>
+            <p class="eng-text">HAPPY BIRTHDAY AMBATUKAM</p>
+            <div class="decor">✨ 🎈 ✨</div>
+        </div>
+    </div>
+
+    <!-- YouTube API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+</body>
+</html>

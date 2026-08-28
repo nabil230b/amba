@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow: hidden;
+    transition: background 1s ease;
+}
+
+/* --- Animasi Salju Pink --- */
+.snow-container {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.snow-flake {
+    position: absolute;
+    background-color: #ffc0cb;
+    border-radius: 50%;
+    opacity: 0.8;
+    filter: blur(1px);
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10vh) translateX(0); }
+    100% { transform: translateY(110vh) translateX(50px); }
+}
+
+/* --- Tampilan Kado --- */
+.content-wrapper { z-index: 10; position: relative; }
+
+.gift-box {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 30px;
+    position: relative;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-20px) rotate(3deg) scale(1.1); }
+}
+
+.box { width: 100%; height: 100%; background: #e74c3c; border-radius: 10px; position: absolute; bottom: 0; }
+.lid { width: 110%; height: 30px; background: #c0392b; position: absolute; top: -10px; left: -5%; z-index: 2; border-radius: 5px; }
+.ribbon { width: 30px; height: 100%; background: #f1c40f; position: absolute; left: 50%; transform: translateX(-50%); }
+
+#openBtn {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50;
+    background: linear-gradient(45deg, #ffdde1, #ee9ca7);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(238, 156, 167, 0.5);
+    transition: 0.3s;
+}
+
+#openBtn:hover { transform: scale(1.1); box-shadow: 0 15px 35px rgba(238, 156, 167, 0.7); }
+
+/* --- Card Pesan (Glassmorphism) --- */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 450px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.4);
+    animation: slideUp 1.2s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(100px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.icon-birthday { font-size: 3rem; margin-bottom: 10px; }
+.main-title { font-size: 1.8rem; line-height: 1.2; }
+.main-title span { font-family: 'Pacifico', cursive; color: #ffc0cb; font-size: 2.2rem; display: block; margin-top: 10px; }
+.quote { font-style: italic; margin: 20px 0; opacity: 0.8; font-weight: 300; }
+.divider { width: 50px; height: 3px; background: #ee9ca7; margin: 20px auto; }
+.eng-text { letter-spacing: 3px; font-size: 0.9rem; color: #ee9ca7; font-weight: bold; }
+
+.hidden { display: none; }
+#player-wrapper { display: none; } /* Musik jalan di latar belakang */
